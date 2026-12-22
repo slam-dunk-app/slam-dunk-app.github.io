@@ -12,7 +12,8 @@ The SLAM Dunk website, served by GitHub Pages.
   see `docs/phone-transfer.md` in
   [slam-dunk](https://github.com/slam-dunk-app/slam-dunk).
 - `.well-known/assetlinks.json`: lets that link open the app (Android App
-  Links). It lists the package `ch.vamr.slamdunk` and the SHA-256 of the
-  certificates it's signed with: the release key, and a debug key for
-  development. Add a developer's debug key here for links to open their builds.
+  Links). It lists the package `io.github.slam_dunk_app.slamdunk` and the
+  SHA-256 of the certificates it's signed with: the release key, and a debug key
+  for development. Add a developer's debug key here for links to open their
+  builds.
 - `.nojekyll`: serve the files as they are, including `.well-known`.

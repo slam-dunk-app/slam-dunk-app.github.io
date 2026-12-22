@@ -3,7 +3,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "ch.vamr.slamdunk",
+      "package_name": "io.github.slam_dunk_app.slamdunk",
       "sha256_cert_fingerprints": [
         "7A:94:E6:4A:14:51:CF:6D:1F:0D:D1:9C:D7:7B:0C:ED:5E:0F:B8:49:CF:37:C2:D4:C5:AC:69:EF:9B:3C:20:4A",
         "E0:A2:47:1B:2E:75:15:A5:30:1C:F8:4B:75:85:B3:91:3C:FC:78:D8:4E:DC:76:7A:48:07:83:71:9C:2C:45:FD"
