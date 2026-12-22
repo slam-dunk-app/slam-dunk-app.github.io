@@ -83,7 +83,7 @@
     // Where the link didn't reach the installed app: hand the same fields to it directly.
     const link = document.getElementById("open-link");
     link.href = "intent://pair?" + location.hash.slice(1) +
-      "#Intent;scheme=vamr;package=ch.vamr.slamdunk;S.browser_fallback_url=" +
+      "#Intent;scheme=slamdunk;package=io.github.slam_dunk_app.slamdunk;S.browser_fallback_url=" +
       encodeURIComponent(location.origin + location.pathname) + ";end";
     document.getElementById("open").hidden = ios;
   }
