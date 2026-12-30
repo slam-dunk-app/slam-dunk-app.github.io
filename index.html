@@ -77,20 +77,23 @@
   </article>
 
   <article class="feature">
-    <div class="art backends" aria-hidden="true">
-      <div class="picker">
-        <div class="row on"><b>OpenVINS</b><span>Filter-based VIO</span></div>
-        <div class="row"><b>ORB-SLAM3</b><span>Visual-inertial SLAM with loop closing</span></div>
-        <div class="row"><b>VINS-Mono</b><span>Optimization-based VIO</span></div>
-      </div>
+    <div class="art backends">
+      <img src="media/backends.webp" alt="The paths of three backends for the same recording, drawn over each other in the hub's 3D view" width="1600" height="1200" loading="lazy">
+      <ul class="legend">
+        <li style="--c: #0a84ff">OpenVINS</li>
+        <li style="--c: #ff375f">ORB-SLAM3</li>
+        <li style="--c: #bf5af2">ORB-SLAM3 mono</li>
+      </ul>
     </div>
     <div class="words">
-      <!-- Placeholder: write this once more backends than OpenVINS exist (see the website todo). -->
       <h2>Your choice of backend</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
-        incididunt ut labore et dolore magna aliqua.</p>
-      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
-        ea commodo consequat.</p>
+      <p>Process a recording with OpenVINS or ORB-SLAM3. Both come with the hub, so there's
+        nothing extra to install.</p>
+      <p>Can't decide? Run several on the same recording and compare their paths in one 3D
+        view.</p>
+      <p class="alt">Need a different one? With some ROS&nbsp;2 work, you can
+        <a href="https://github.com/slam-dunk-app/slam-dunk/blob/main/docs/backend-interface.md">add
+        your own</a> in a fork of the repo.</p>
     </div>
   </article>
 

@@ -5,8 +5,8 @@ The SLAM Dunk website, served by GitHub Pages.
 - `index.html`: the home page. In `media/`, `viewer.mp4` and `hub-map.webp`
   show a real recording replayed in the hub's viewer, the phone screens are
   stills of the app's design mock, and `aprilgrid.svg` and `calibration.svg`
-  are drawn: calibration isn't in the app yet, and the backend section has
-  placeholder text until there are more backends than OpenVINS.
+  are drawn. `backends.webp` is the hub's 3D view of one recording processed
+  with each backend at half speed (`SLAM_DUNK_HUB_RATE=0.5`).
 - `pair.html` (`/pair`): where the hub's pairing code leads when the app isn't
   installed. The code is a link, `https://slam-dunk-app.github.io/pair#v=1&hub=…`;
   see `docs/phone-transfer.md` in
