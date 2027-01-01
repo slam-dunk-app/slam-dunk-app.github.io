@@ -168,22 +168,26 @@ a.badge:active { opacity: 0.8; }
   position: absolute; right: 8%; bottom: 9%; width: 23%; height: auto; border-radius: 18px;
   box-shadow: 0 0 0 4px #000, 0 0 0 5px rgba(255, 255, 255, 0.18), 0 24px 48px -8px #000;
 }
-/* Calibration: the target lying in the back, the phone filming it in front. */
-.calib .laptop { position: absolute; left: 7%; top: 20%; width: 58%; }
-.calib .screen {
-  aspect-ratio: 16 / 10; display: grid; place-items: center; background: #fff;
-  border: 6px solid #2a2a2e; border-bottom-width: 10px; border-radius: 10px 10px 0 0;
+/* Calibration: the same setup, the phone a little larger and hiding the words beside the board. */
+.calib { align-content: center; }
+.calib .laptop { position: relative; width: 74%; margin: 0 0 4% 7%; justify-self: start; }
+.calib .laptop img {
+  width: 100%; height: auto; border-radius: 10px 10px 0 0;
+  border: 6px solid #2a2a2e; border-bottom-width: 10px; background: #000;
 }
-.calib .screen img { width: 52%; height: auto; }
+/* A white page is glaring on this dark one: a shade over the screen. */
+.calib .laptop::before {
+  content: ""; position: absolute; inset: 6px 6px 21px;
+  background: linear-gradient(115deg, rgba(20, 26, 38, 0.06), rgba(20, 26, 38, 0.26));
+}
 .calib .laptop::after {
   content: ""; display: block; height: 12px; margin: 0 -6%; border-radius: 2px 2px 14px 14px;
   background: linear-gradient(#3a3a3f, #232326); box-shadow: 0 20px 40px -12px #000;
 }
 .calib .phone {
-  position: absolute; right: 12%; top: 8%; width: 31%; height: auto; border-radius: 24px;
-  box-shadow: 0 0 0 5px #000, 0 0 0 6px rgba(255, 255, 255, 0.18), 0 24px 48px -8px #000;
+  position: absolute; right: 8%; bottom: 8%; width: 27%; height: auto; border-radius: 20px;
+  box-shadow: 0 0 0 4px #000, 0 0 0 5px rgba(255, 255, 255, 0.18), 0 24px 48px -8px #000;
 }
-/* Its black background lets the card show through. */
 .backends { container-type: inline-size; }
 .backends img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: screen; }
 /* The colours are the hub's (hub/app/src/view/palette.ts). */
