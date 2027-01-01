@@ -92,7 +92,7 @@
       <p>Can't decide? Run several on the same recording and compare their paths in one 3D
         view.</p>
       <p class="alt">Need a different one? With some ROS&nbsp;2 work, you can
-        <a href="https://github.com/slam-dunk-app/slam-dunk/blob/main/docs/backend-interface.md">add
+        <a href="https://github.com/slam-dunk-app/slam-dunk/blob/main/docs/backend-interface.md#adding-a-backend">add
         your own</a> in a fork of the repo.</p>
     </div>
   </article>
@@ -144,7 +144,7 @@
         <p>The hub is the part on your laptop. You need <a href="https://git-scm.com">git</a>
           and <a href="https://docs.docker.com/get-docker/">Docker</a>. Clone the repo and
           start the hub. Once it's ready, it opens in your browser.</p>
-        <p>The first start downloads the SLAM backend, which may take a couple of minutes.</p>
+        <p>The first start downloads the SLAM backends, which may take a couple of minutes.</p>
       </div>
       <div class="code">
         <pre><code>git clone https://github.com/slam-dunk-app/slam-dunk
@@ -158,26 +158,31 @@ cd slam-dunk
     </li>
     <li class="solo">
       <div class="step">
+        <h3>Pair your phone</h3>
+        <p>Turn on your phone's hotspot and connect the laptop to it. Click <b>Pair a phone</b>
+          in the hub, scan the code with your phone's camera and tap <b>Pair</b>. You only need
+          to do this once.</p>
+      </div>
+    </li>
+    <li class="solo">
+      <div class="step">
         <h3>Record</h3>
         <p>Open SLAM Dunk on your phone and record something. Move slowly, and avoid dim
           places, moving objects, and bare walls or anything else with little texture.</p>
-      </div>
-    </li>
-    <li class="solo">
-      <div class="step">
-        <h3>Transfer</h3>
-        <p>Connect your laptop to the phone's hotspot. Click <b>Pair a phone</b> in the hub,
-          scan the code with your phone's camera and tap <b>Pair</b>. Then click <b>Fetch</b>
-          next to your recording. Recordings you make after pairing come over by themselves.</p>
+        <p>Keep the app open when you're done. The recording comes over to the laptop by itself
+          while it's connected to the hotspot.</p>
         <p class="alt">Prefer another way? Copy the recording's folder to the laptop however you
           like, and add it with <b>Import</b> in the hub.</p>
+        <p class="alt">Optional: calibrate the camera before you record. Click <b>Calibration
+          board</b> in the hub, then tap <b>Calibrate</b> in the app's settings.</p>
       </div>
     </li>
     <li class="solo">
       <div class="step">
-        <h3>Process and view</h3>
-        <p>Click <b>Process</b> on the recording. When it's done, click <b>Play</b> to watch
-          the path and the map build up.</p>
+        <h3>Slam dunk!</h3>
+        <p>Now for the best part. Open your recording in the hub, click <b>Process</b> next to a
+          backend and press play. That's you, walking through your own 3D map. How cool is
+          that?</p>
       </div>
     </li>
   </ol>
